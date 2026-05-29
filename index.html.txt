@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        < img src="https://picsum.photos/200" class="avatar">
+
+        <h1>你好，我是XXX</h1>
+
+        <p class="intro">
+            一名热爱AI、编程、设计和创作的大学生。
+        </p >
+
+        <div class="buttons">
+            <a href=" ">GitHub</a >
+            <a href="#">Bilibili</a >
+            <a href="#">联系我</a >
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
